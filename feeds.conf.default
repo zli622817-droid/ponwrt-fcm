@@ -9,4 +9,5 @@ src-git pon_userspace https://github.com/pbs05/openwrt-pon-userspace.git
 #src-git oldpackages http://git.openwrt.org/packages.git
 #src-link custom /usr/src/openwrt/custom-feed
 src-git fanchmwrt https://github.com/fanchmwrt/fanchmwrt-packages.git
+src-git carbon https://github.com/mrjoechen/luci-theme-carbon.git^a65c3a75c9db68d7dabb62a1e9b34a0fb730e846
 

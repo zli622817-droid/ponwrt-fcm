@@ -31,7 +31,6 @@ jobs:
       matrix:
         target:
           - an7581
-          - an7583
 
     steps:
       - uses: actions/checkout@v6
@@ -69,6 +68,13 @@ jobs:
         run: |
           ./scripts/feeds update -a
           ./scripts/feeds install -a
+
+      - name: Apply LuCI speed patches
+        run: |
+          for p in patches/luci-speed/*.patch; do
+            echo "Applying $p"
+            patch -p1 -d feeds/luci < "$p"
+          done
 
       - name: Load repository signing key
         env:
