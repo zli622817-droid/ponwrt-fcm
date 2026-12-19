@@ -61,7 +61,6 @@ DEFAULT_PACKAGES.router:=\
 	kmod-fwx \
 	libfwx_common \
 	luci \
-	luci-theme-fanchmwrt \
 	luci-app-fwx-appfilter \
 	luci-app-fwx-dashboard \
 	luci-app-fwx-feature \
